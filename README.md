@@ -1,1 +1,1 @@
-SAC from scratch
+RL algorithm SAC from scratch
